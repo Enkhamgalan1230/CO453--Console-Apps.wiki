@@ -22,43 +22,24 @@ This application will allow users to convert measurement units to other units. T
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screenshot1](https://github.com/Enkhamgalan1230/CO453/blob/c47be9dd1649b001f1c377ea158df54848a9afd3/ConsoleAppProject/Images/Screenshot%202023-03-02%20165116.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
+![Screenshot 2](https://github.com/Enkhamgalan1230/CO453/blob/85f05d7cc984d663f17bc234c833532defc87279/ConsoleAppProject/Images/Screenshot%202.png)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Screenshot 3](https://github.com/Enkhamgalan1230/CO453/blob/09cef0f852b6677225e08a373f151419aba6380b/ConsoleAppProject/Images/Screenshot%203png.png)
+
 ### Screen Shot 4
-Screen shots showing that the outstanding features are working
+Able to convert from 7 different units.
+![Screenshot 4](https://github.com/Enkhamgalan1230/CO453/blob/e4802de3d6a35286f208cf8db184e86055b1578a/ConsoleAppProject/Images/Screenshot%204.png)
 
 ## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
+### Unit Testing 
+![UnitTest](https://github.com/Enkhamgalan1230/CO453/blob/6cf6d33fe0e02ed93b2b65e8f839366df5455b37/ConsoleAppProject/Images/Screenshot%205.png)
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
-*This screen shot needs replacing by the students own unit testing*
-
-### Valid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
-
-### Invalid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
