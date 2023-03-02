@@ -15,7 +15,7 @@ This application will allow users to convert measurement units to other units. T
 
 ## UML Design
 ### Activity Diagram
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Diagram.jpg)
+![Diagram](https://github.com/Enkhamgalan1230/CO453/blob/2ba8f5d084228f52e8c74269f0f1fc8cff7a1e8a/ConsoleAppProject/Images/Diagram.jpg)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
