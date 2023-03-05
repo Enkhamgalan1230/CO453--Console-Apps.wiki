@@ -3,16 +3,16 @@
 This application will allow users to convert measurement units to other units. There are 7 possible units to choose from and convert to. The user is able to input the value and see the output
 
 ### Features
-1. Convert units to seven other units which are miles, feet, metres, kilometres, centimetres, yards, and inches.
+1. Convert units to seven other units: miles, feet, metres, kilometres, centimetres, yards, and inches.
 2. Prompt the user to select which unit to convert from.
 3. Prompt the user to select which unit to convert to.
 4. Output header messages.
 5. Convert the distance entered into the to distance using the selected units.
-6. Output the distance in the to distance units.
+6. Output the distance in the 'to' distance units.
 7. Output an error message when an invalid distance is entered
 8. Output an error message when an invalid unit choice is entered
 9. Console interface. 
-
+(All required features are available including one outstanding feature) 
 ## UML Design
 ### Activity Diagram
 ![Diagram](https://github.com/Enkhamgalan1230/CO453/blob/2ba8f5d084228f52e8c74269f0f1fc8cff7a1e8a/ConsoleAppProject/Images/Diagram.jpg)
@@ -21,25 +21,28 @@ This application will allow users to convert measurement units to other units. T
 
 ## Required Screen Shots
 ### Screen Shot 1 
+
+![Screenshot1](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%201%20for%20dis.png)
 One Sample Conversion with valid data
 
-![Screenshot1](https://github.com/Enkhamgalan1230/CO453/blob/c47be9dd1649b001f1c377ea158df54848a9afd3/ConsoleAppProject/Images/Screenshot%202023-03-02%20165116.png)
 ### Screen Shot 2 
+![Screenshot 2](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%202%20for%20dis.png)
 Entering an invalid distance. 
-![Screenshot 2](https://github.com/Enkhamgalan1230/CO453/blob/85f05d7cc984d663f17bc234c833532defc87279/ConsoleAppProject/Images/Screenshot%202.png)
+
 ### Screen Shot 3
+![Screenshot 3](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%203%20for%20dis%20.png)
 Entering an invalid choice of distance unit.
-![Screenshot 3](https://github.com/Enkhamgalan1230/CO453/blob/09cef0f852b6677225e08a373f151419aba6380b/ConsoleAppProject/Images/Screenshot%203png.png)
 
 ### Screen Shot 4
+
+![ss4 1](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%204%201%20for%20dis.png)
+![ss4 2](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%204%202%20for%20dis.png)
+![ss4 3](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%204%203%20for%20dis.png)
 Able to convert from 7 different units.
-![Screenshot 4](https://github.com/Enkhamgalan1230/CO453/blob/e4802de3d6a35286f208cf8db184e86055b1578a/ConsoleAppProject/Images/Screenshot%204.png)
 
 ## Feature Testing
 ### Unit Testing 
-![UnitTest](https://github.com/Enkhamgalan1230/CO453/blob/6cf6d33fe0e02ed93b2b65e8f839366df5455b37/ConsoleAppProject/Images/Screenshot%205.png)
-
-
+![UnitTest](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%205%20for%20dis.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
