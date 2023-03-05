@@ -45,16 +45,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. Displaying a message to BAME groups    
 
 *Please replace this example console screen shot*    
+# Metric 
+![bm1](https://github.com/Enkhamgalan1230/CO453/blob/e767e70d4272b09109f39d515a7d8f5e0eed2e57/ConsoleAppProject/Images/bmi/Screenshot%201%20bmi.png)
+# Imperial
+![bm2](https://github.com/Enkhamgalan1230/CO453/blob/e767e70d4272b09109f39d515a7d8f5e0eed2e57/ConsoleAppProject/Images/bmi/Screenshot%202%20bmi.png)
+# Errors
+![bm3](https://github.com/Enkhamgalan1230/CO453/blob/e767e70d4272b09109f39d515a7d8f5e0eed2e57/ConsoleAppProject/Images/bmi/Screenshot%203%20error.png)
+![bm4](https://github.com/Enkhamgalan1230/CO453/blob/e767e70d4272b09109f39d515a7d8f5e0eed2e57/ConsoleAppProject/Images/bmi/Screenshot%204%20error.png)
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -66,12 +64,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Website
+2. GUI
+3. More options for gender and age
+4. Less code
+5. thanks.
