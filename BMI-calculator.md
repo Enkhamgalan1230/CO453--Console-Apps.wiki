@@ -8,23 +8,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
 
-## Basic Features (aprox. 45%)
+## Features
 1. Output a heading and a introduction explaining the application
 2. Prompts the use to enter their weight and height.
 3. Calculates and displays their BMI value.
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
-6. Outputs the WHO (World Health Organisation) weight status as illustrated below
-
-| WHO Weight Status | BMI kg/m<sup>2</sup> |
-| ----- | ------- |
-| Underweight | < 18.50 |
-| Normal      | 18.5 - 24.9 |
-| Overweight  | 25.0 - 29.9 |
-| Obese Class I | 30.0 - 34.9 |
-| Obese Class II | 35.0 - 39.9 |
-| Obese Class III | >= 40.0 |
-
-## Advanced Features (75%)
+   Outputs the WHO (World Health Organisation) weight status.
 4. Allows users a choice of imperial units or metric units        
 **Imperial Units:** weight in stones and pounds, height in feet and inches    
 **Metric Units:** weight in Kilograms, height in metres
