@@ -23,37 +23,35 @@ This application will allow users to convert measurement units to other units. T
 ### Screen Shot 1 
 
 ![Screenshot1](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%201%20for%20dis.png)
-\t
-One Sample Conversion with valid data
+<p> One Sample Conversion with valid data</p> 
+
 
 ### Screen Shot 2 
 ![Screenshot 2](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%202%20for%20dis.png)
-\t
-Entering an invalid distance. 
+<p> Entering an invalid distance. </p>
 
 ### Screen Shot 3
 ![Screenshot 3](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%203%20for%20dis%20.png)
-\t
-Entering an invalid choice of distance unit.
+
+<p>Entering an invalid choice of distance unit.</p>
 
 ### Screen Shot 4
 
 ![ss4 1](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%204%201%20for%20dis.png)
-\t
+
 ![ss4 2](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%204%202%20for%20dis.png)
-\t
+
 ![ss4 3](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%204%203%20for%20dis.png)
-\t
-Able to convert from 7 different units.
+
+<p>Able to convert from 7 different units.</p>
 
 ## Feature Testing
 ### Unit Testing 
 ![UnitTest](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%205%20for%20dis.png)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Graphical User Interface
+2. Could have used more units 
+3. Website
+4. Shorter code
+5. thanks. 
