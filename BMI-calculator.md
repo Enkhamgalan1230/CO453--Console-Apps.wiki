@@ -62,25 +62,25 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |BMI =  17.2307  | good |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |BMI =  17.8366  | good |
-| 03 | Underweight max | height = 1.625, weight = 50.0 | BMI = 18 |BMI =  18.9349  | good |
-| 04 | Underweight max | height = 1.625, weight = 63.6 | BMI = 24 |BMI =  24.0852  | good |
-| 05 | Underweight max | height = 1.625, weight = 65.9 | BMI = 25 |BMI =  24.9562  | good |
-| 06 | Underweight max | height = 1.625, weight = 77.3 | BMI = 29 |BMI =  29.2733  | good |
-| 07 | Underweight max | height = 1.625, weight = 79.5 | BMI = 30 |BMI =  30.1065  | good |
-| 08 | Underweight max | height = 1.625, weight = 97.7 | BMI = 37 |BMI =  36.9988  | good|
-| 09 | Underweight max | height = 1.727, weight = 45.5 | BMI = 15 |BMI =  15.2555  | good |
+| 03 | Healthy min | height = 1.625, weight = 50.0 | BMI = 18 |BMI =  18.9349  | good |
+| 04 | Healthy max | height = 1.625, weight = 63.6 | BMI = 24 |BMI =  24.0852  | good |
+| 05 | Overweight min | height = 1.625, weight = 65.9 | BMI = 25 |BMI =  24.9562  | good |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 |BMI =  29.2733  | good |
+| 07 | Obese min | height = 1.625, weight = 79.5 | BMI = 30 |BMI =  30.1065  | good |
+| 08 | Obese max | height = 1.625, weight = 97.7 | BMI = 37 |BMI =  36.9988  | good|
+| 09 | Underweight min | height = 1.727, weight = 45.5 | BMI = 15 |BMI =  15.2555  | good |
 | 10 | Underweight max | height = 1.727, weight = 54.5 | BMI = 18 |BMI =  18.2730  | good |
 | 11 | Underweight max | height = 1.727, weight = 56.8 | BMI = 19 |BMI =  19.0442  | good |
-| 12 | Underweight max | height = 1.727, weight = 72.7 | BMI = 24 |BMI =  24.3752  | good |
-| 12 | Underweight max | height = 1.727, weight = 75.0 | BMI = 25 |BMI =  25.1464  | good |
-| 13 | Underweight max | height = 1.727, weight = 88.6 | BMI = 29 |BMI =  29.7063  | good |
-| 14 | Underweight max | height = 1.727, weight = 90.9 | BMI = 30 |BMI =  30.4774  | good |
-| 15 | Underweight max | height = 1.727, weight = 97.7 | BMI = 32 |BMI =  32.7574  | good |
-| 16 | Underweight max | height = 1.803, weight = 45.5 | BMI = 14 |BMI =  13.9965  | good |
+| 12 | Healthy min | height = 1.727, weight = 72.7 | BMI = 24 |BMI =  24.3752  | good |
+| 12 | Healthy max | height = 1.727, weight = 75.0 | BMI = 25 |BMI =  25.1464  | good |
+| 13 | Overweight min | height = 1.727, weight = 88.6 | BMI = 29 |BMI =  29.7063  | good |
+| 14 | Overweight max | height = 1.727, weight = 90.9 | BMI = 30 |BMI =  30.4774  | good |
+| 15 | Obese min | height = 1.727, weight = 97.7 | BMI = 32 |BMI =  32.7574  | good |
+| 16 | Underweight min | height = 1.803, weight = 45.5 | BMI = 14 |BMI =  13.9965  | good |
 | 17 | Underweight max | height = 1.803, weight = 59.1 | BMI = 18 |BMI =  18.1800  | good |
-| 18 | Underweight max | height = 1.803, weight = 61.4 | BMI = 18 |BMI =  18.8876  | good |
-| 19 | Underweight max | height = 1.803, weight = 79.5 | BMI = 24 |BMI =  24.4554  | good |
-| 20 | Underweight max | height = 1.803, weight = 95.5 | BMI = 29 |BMI =  29.3773  | good |
+| 18 | Healthy min | height = 1.803, weight = 61.4 | BMI = 18 |BMI =  18.8876  | good |
+| 19 | Healthy max | height = 1.803, weight = 79.5 | BMI = 24 |BMI =  24.4554  | good |
+| 20 | Overweight min | height = 1.803, weight = 95.5 | BMI = 29 |BMI =  29.3773  | good |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 
