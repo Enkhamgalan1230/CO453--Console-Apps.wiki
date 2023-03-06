@@ -17,7 +17,7 @@ This application will allow users to convert measurement units to other units. T
 ### Activity Diagram
 ![Diagram](https://github.com/Enkhamgalan1230/CO453/blob/2ba8f5d084228f52e8c74269f0f1fc8cff7a1e8a/ConsoleAppProject/Images/Diagram.jpg)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![diag](https://github.com/Enkhamgalan1230/CO453/blob/7fbe3f6e5ae5e1d0e3b28cb1910f1581e7ab040a/ConsoleAppProject/Images/ClassDiagram1.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
