@@ -51,6 +51,23 @@ This application will allow users to convert measurement units to other units. T
 ![Manual test](https://github.com/Enkhamgalan1230/CO453/blob/17403d3c148a579dc049d8d9d2a7abc2648c1305/ConsoleAppProject/Images/IMG-1842.jpg)
 <h3> Also I did manual checking on the paper one by one. </h3>
 
+### Valid Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | miles = 2 | 10560 | 10560 | good |
+| 02 | Feet to Miles | feet = 10560 | 2 | 2 | good |
+| 03 | Miles to Metres | miles = 2 | 3218.688 | 3218.688 | good |
+| 04 | Metres to Miles | metres = 3218.688 | 2 | 2 | good  |
+| 05 | Metres to Feet | metres = 0.6096 | 2 | 2 | good |
+| 06 | Feet to Metres | feet = 2 | 0.6096 | 0.6096 | good |
+
+### Invalid Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat | good  |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message & repeat | good |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & & repeat | good |
+
 ## Evaluation
 1. Graphical User Interface 
 2. Could have used more units 
