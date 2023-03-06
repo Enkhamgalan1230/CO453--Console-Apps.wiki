@@ -94,4 +94,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. GUI
 3. More options for gender and age
 4. Less code
-5. thanks.
+5. Could have asked for restart from users after the conversion 
