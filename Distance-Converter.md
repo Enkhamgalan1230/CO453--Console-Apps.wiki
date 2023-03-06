@@ -48,6 +48,8 @@ This application will allow users to convert measurement units to other units. T
 ## Feature Testing
 ### Unit Testing 
 ![UnitTest](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%205%20for%20dis.png)
+![Manual test](https://github.com/Enkhamgalan1230/CO453/blob/17403d3c148a579dc049d8d9d2a7abc2648c1305/ConsoleAppProject/Images/IMG-1842.jpg)
+<h3> Also I did manual checking on paper one by one. </h3>
 
 ## Evaluation
 1. Graphical User Interface
