@@ -81,6 +81,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 18 | Healthy min | height = 1.803, weight = 61.4 | BMI = 18 |BMI =  18.8876  | good |
 | 19 | Healthy max | height = 1.803, weight = 79.5 | BMI = 24 |BMI =  24.4554  | good |
 | 20 | Overweight min | height = 1.803, weight = 95.5 | BMI = 29 |BMI =  29.3773  | good |
+| 21 | Extremely obese min | height = 1.524, weight = 93.2 | BMI = 40 |BMI =  40.1278  | good |
+| 22 | Extremely obese max | height = 1.524, weight = 97.7 | BMI = 42 |BMI =  42.0653  | good |
+| 23 | Extremely obese min | height = 1.549, weight = 97.7 | BMI = 40 |BMI =  40.71849  | good |
+| 24 | Underweight min | height = 1.524, weight = 45.5 | BMI = 19 |BMI =  19.5903  | good |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 
