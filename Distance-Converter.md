@@ -1,6 +1,6 @@
 # App01: Distance Converter
 ## Description
-This application will allow users to convert measurement units to other units. There are 7 possible units to choose from and convert to. The user is able to input the value and see the output
+This application will allow users to convert measurement units to other units. There are 7 possible units to choose from and convert to. The user can input the value and see the output
 
 ### Features
 1. Convert units to seven other units: miles, feet, metres, kilometres, centimetres, yards, and inches.
@@ -49,11 +49,11 @@ This application will allow users to convert measurement units to other units. T
 ### Unit Testing 
 ![UnitTest](https://github.com/Enkhamgalan1230/CO453/blob/71208e472c275c1d95c3d26b5960df76036148ab/ConsoleAppProject/Images/DistanceConv/Screenshot%205%20for%20dis.png)
 ![Manual test](https://github.com/Enkhamgalan1230/CO453/blob/17403d3c148a579dc049d8d9d2a7abc2648c1305/ConsoleAppProject/Images/IMG-1842.jpg)
-<h3> Also I did manual checking on paper one by one. </h3>
+<h3> Also I did manual checking on the paper one by one. </h3>
 
 ## Evaluation
-1. Graphical User Interface
+1. Graphical User Interface 
 2. Could have used more units 
-3. Website
+3. Website access for users
 4. Shorter code
-5. thanks. 
+5. Could have asked for restart from users after the application finished if necessary  
