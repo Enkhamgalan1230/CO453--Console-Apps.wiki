@@ -19,14 +19,19 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-*to be inserted by the student*
+
+![](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/ClassDiagram3.png)
+
 ## Testing
 
 ### Console Screen Shot
 *sth*
 
+
 ### Results of Unit Testing
-*Unit testing screen shots*
+*Unit testing screen shot*
+
+![](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122529.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
