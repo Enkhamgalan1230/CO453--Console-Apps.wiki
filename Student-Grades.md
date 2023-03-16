@@ -22,10 +22,37 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/ClassDiagram3.png)
 
-## Testing
+# Testing
 
-### Console Screen Shot
-*sth*
+## Console Screen Shot
+
+### Menu
+
+![menu](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122107.png)
+
+### Errors
+
+![input error](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122150.png)
+
+### Succesful input
+
+![successful input](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122301.png)
+
+### Grade output
+
+![grades](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122334.png)
+
+### Statistics
+
+![statistic ](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122356.png)
+
+### Grade Profile
+
+![grade profile](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122417.png)
+
+### Exit
+![exit](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122434.png)
+
 
 
 ### Results of Unit Testing
@@ -35,8 +62,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Removing the student from the list
+2. Changing the mark in case it isn't correct
+3. Web version
+4. graphical Web interface
+5. List names in alphabetical order
