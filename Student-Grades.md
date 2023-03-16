@@ -22,7 +22,7 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ### UML: Class Diagram 
 
-![](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/ClassDiagram3.png)
+![](https://github.com/Enkhamgalan1230/CO453/blob/2b5bb39108b788dc659abc1d44e7a5f001a6280e/grades/ClassDiagram69.png)
 
 # Testing
 
@@ -60,7 +60,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Results of Unit Testing
 *Unit testing screen shot*
 
-![](https://github.com/Enkhamgalan1230/CO453/blob/67d33f33317df91b20f715443beb31ea099ca0b3/grades/Screenshot%202023-03-16%20122529.png)
+![](https://github.com/Enkhamgalan1230/CO453/blob/bccf06aeb4a5bab20eb84c6b620faa49a8d43808/grades/ss.png)
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
