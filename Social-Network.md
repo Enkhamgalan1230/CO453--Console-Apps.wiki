@@ -92,15 +92,17 @@ The user can:-
 
 | Test | Expected outcome | pass/fail |
 | :----: | :----: | ---- |
-| Output menu | Menu works for user | :white_check_mark:|
-| Post message | make a post | :white_check_mark: |
-| Post Image | make an Image post | :white_check_mark: |
+| Output the menu | Menu with 7 choices appear | :white_check_mark:|
+| Post a message | message gets posted | :white_check_mark: |
+| Post an image | image gets posted | :white_check_mark: |
 | Add a comment | Comment added to post | :white_check_mark: |
-| Remove post | Post removed from list | :white_check_mark: |
+| Remove a post | Post removed from newsfeed | :white_check_mark: |
+| Remove all post | All posts removed from newsfeed | :white_check_mark: |
 | Like/dislike post | Like/dislike added/removed | :white_check_mark: |
-| display posts by user | post displayed | :white_check_mark: |
-| display all posts | posts displayed | :white_check_mark: |
-| Quit | application quit | :white_check_mark: |
+| Display posts by user | posts displayed | :white_check_mark: |
+| Display posts by date | posts displayed | :white_check_mark: |
+| Display all posts | posts displayed | :white_check_mark: |
+| Quit | application finishes | :white_check_mark: |
 
 
 ## Evaluation
