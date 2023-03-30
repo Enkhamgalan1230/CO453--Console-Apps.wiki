@@ -70,6 +70,24 @@ The user can:-
 ## Quit
 ![](https://github.com/Enkhamgalan1230/CO453/blob/d636e0aa58bae2d22f0f588bde0e4af44bad33fd/ConsoleAppProject/Images/SS%20for%20app04/10%20quit.png)
 
+#Error messages
+
+## Wrong choice
+![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error%20message%20.png)
+
+## Empty years
+![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error2.png)
+![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error%204.png)
+
+## Invalid username search
+![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error3.png)
+
+## Trying to show posts when there are no posts available
+![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error4.png)
+
+## Trying to write more than maximum amount
+![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error5.png)
+
 ### Black Box Testing
 *NONE*
 ## Evaluation
