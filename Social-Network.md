@@ -108,7 +108,6 @@ The user can:-
 | 14 | Message when user enters more letters than max | Error message | Error message | :white_check_mark: |
 | 15 | Error message when invalid user name enter to search | Says there is nothing to show | Says there is nothing to show | :white_check_mark: |
 | 16 | Error message when invalid date enter to search | Says there is nothing to show | Says there is nothing to show | :white_check_mark: |
-| 17 | Symbols for username | Error message | Error message | :white_check_mark: |
 
 
 
