@@ -96,4 +96,4 @@ The user can:-
 2. Could have added a password feature to the app
 3. Could have added a feature that clears the console after a certain time
 4. Database 
-5. thanks
+5. Shorter code
