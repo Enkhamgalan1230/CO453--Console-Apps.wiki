@@ -90,25 +90,25 @@ The user can:-
 
 ### Black Box Testing
 
-| Test | Expected outcome | pass/fail |
-| :----: | :----: | ---- |
-| Output the menu | Menu with 7 choices appear | :white_check_mark:|
-| Post a message | message gets posted | :white_check_mark: |
-| Post an image | image gets posted | :white_check_mark: |
-| Add a comment | Comment added to post | :white_check_mark: |
-| Remove a post | Post removed from newsfeed | :white_check_mark: |
-| Remove all post | All posts removed from newsfeed | :white_check_mark: |
-| Like/dislike post | Like/dislike added/removed | :white_check_mark: |
-| Display posts by user | posts displayed | :white_check_mark: |
-| Display posts by date | posts displayed | :white_check_mark: |
-| Display all posts | posts displayed | :white_check_mark: |
-| Quit | application finishes | :white_check_mark: |
-| User login and log out | login as a new or existing user | :white_check_mark: |
-| Message when wrong menu choice | Error message | :white_check_mark: |
-| Message when user enters more letters than max | Error message | :white_check_mark: |
-| Error message when invalid user name enter to search | Says there is nothing to show | :white_check_mark: |
-| Error message when invalid date enter to search | Says there is nothing to show | :white_check_mark: |
-| Symbols for username | Error message | :white_check_mark: |
+| Test No | Test | Expected outcome | Actual outcome | pass/fail |
+|:---:| :----: | :----: | :----: | ---- |
+| 01 | Output the menu | Menu with 7 choices appear | Menu with 7 choices appear | :white_check_mark:|
+| 02 | Post a message | message gets posted | message gets posted | :white_check_mark: |
+| 03 | Post an image | image gets posted | image gets posted | :white_check_mark: |
+| 04 | Add a comment | Comment added to post | Comment added to post | :white_check_mark: |
+| 05 | Remove a post | Post removed from newsfeed | Post removed from newsfeed | :white_check_mark: |
+| 06 | Remove all post | All posts removed from newsfeed | All posts removed from newsfeed | :white_check_mark: |
+| 07 | Like/dislike post | Like/dislike added/removed | Like/dislike added/removed | :white_check_mark: |
+| 08 | Display posts by user | posts displayed | posts displayed | :white_check_mark: |
+| 09 | Display posts by date | posts displayed | posts displayed | :white_check_mark: |
+| 10 | Display all posts | posts displayed | posts displayed | :white_check_mark: |
+| 11 | Quit | application finishes | application finishes | :white_check_mark: |
+| 12 | User login and log out | login as a new or existing user | login as a new or existing user | :white_check_mark: |
+| 13 | Message when wrong menu choice | Error message | Error message | :white_check_mark: |
+| 14 | Message when user enters more letters than max | Error message | Error message | :white_check_mark: |
+| 15 | Error message when invalid user name enter to search | Says there is nothing to show | Says there is nothing to show | :white_check_mark: |
+| 16 | Error message when invalid date enter to search | Says there is nothing to show | Says there is nothing to show | :white_check_mark: |
+| 17 | Symbols for username | Error message | Error message | :white_check_mark: |
 
 
 
