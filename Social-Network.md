@@ -74,8 +74,8 @@ The user can:-
 *NONE*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could have used Web version
+2. Could have added a password feature to the app
+3. Could have added a feature that clears the console after a certain time
+4. Database 
+5. thanks
