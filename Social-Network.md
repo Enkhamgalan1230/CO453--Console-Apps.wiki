@@ -70,7 +70,7 @@ The user can:-
 ## Quit
 ![](https://github.com/Enkhamgalan1230/CO453/blob/d636e0aa58bae2d22f0f588bde0e4af44bad33fd/ConsoleAppProject/Images/SS%20for%20app04/10%20quit.png)
 
-#Error messages
+# Error messages
 
 ## Wrong choice
 ![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error%20message%20.png)
