@@ -89,7 +89,20 @@ The user can:-
 ![](https://github.com/Enkhamgalan1230/CO453/blob/7268cfc334ee03969a1a874c7da04604838991f2/ConsoleAppProject/Images/error%20for%20app04/11%20error5.png)
 
 ### Black Box Testing
-*NONE*
+
+| Test | Expected outcome | pass/fail |
+| :----: | :----: | ---- |
+| Output menu | Menu works for user | :white_check_mark:|
+| Post message | make a post | :white_check_mark: |
+| Post Image | make an Image post | :white_check_mark: |
+| Add a comment | Comment added to post | :white_check_mark: |
+| Remove post | Post removed from list | :white_check_mark: |
+| Like/dislike post | Like/dislike added/removed | :white_check_mark: |
+| display posts by user | post displayed | :white_check_mark: |
+| display all posts | posts displayed | :white_check_mark: |
+| Quit | application quit | :white_check_mark: |
+
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Could have used Web version
