@@ -103,6 +103,13 @@ The user can:-
 | Display posts by date | posts displayed | :white_check_mark: |
 | Display all posts | posts displayed | :white_check_mark: |
 | Quit | application finishes | :white_check_mark: |
+| User login and log out | login as a new or existing user | :white_check_mark: |
+| Message when wrong menu choice | Error message | :white_check_mark: |
+| Message when user enters more letters than max | Error message | :white_check_mark: |
+| Error message when invalid user name enter to search | Says there is nothing to show | :white_check_mark: |
+| Error message when invalid date enter to search | Says there is nothing to show | :white_check_mark: |
+| Symbols for username | Error message | :white_check_mark: |
+
 
 
 ## Evaluation
