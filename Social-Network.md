@@ -90,7 +90,7 @@ The user can:-
 
 ### Black Box Testing
 
-| Test No | Test | Expected outcome | Actual outcome | pass/fail |
+| Test No | Test | Expected outcome | Actual outcome | Pass(:white_check_mark:)/Fail(:x:) |
 |:---:| :----: | :----: | :----: | ---- |
 | 01 | Output the menu | Menu with 7 choices appear | Menu with 7 choices appear | :white_check_mark:|
 | 02 | Post a message | message gets posted | message gets posted | :white_check_mark: |
